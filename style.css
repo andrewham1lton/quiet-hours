@@ -66,3 +66,12 @@ nav { flex-wrap: wrap; }
   }
   .shots figure { scroll-snap-align: start; }
 }
+
+/* Guides (AB#3039) */
+.landing ol { padding-left: 1.4em; }
+.guide table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; line-height: 1.45; }
+.guide th, .guide td { text-align: left; vertical-align: top; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); }
+.guide thead th { color: var(--muted); font-weight: 600; }
+.guide tbody th { font-weight: 600; }
+.guide .card .store { margin-top: 4px; }
+@media (max-width: 600px) { .guide table { font-size: 14px; } }
